@@ -1,0 +1,7 @@
+objective,metric,num_leaves,learning_rate,num_boost_round,stopping_rounds,mae_score
+huber,mae,51,0.1,6000,50,15.68189573736822
+huber,mae,51,0.3,6000,50,15.600644658132683
+regression_l1,mae,51,0.3,6000,50,15.674668735886
+regression_l1,mae,51,0.1,6000,50,15.623861266714478
+regression_l1,mae,75,0.3,6000,50,15.64509940780233
+regression_l1,mae,50,0.3,6000,50,15.65097806437975
